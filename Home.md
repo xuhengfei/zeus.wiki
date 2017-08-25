@@ -20,6 +20,6 @@
 * [用户进阶手册](wiki/用户进阶手册)
 * [管理员配置手册](wiki/管理员配置手册)
 
-大家对宙斯的功能或者使用如有不明白的地方，也欢迎到 https://github.com/alibaba/zeus/issues/new 提出来，我们会优先将反馈的问题写入文档
+大家对宙斯的功能或者使用如有不明白的地方，也欢迎到 https://github.com/xuhengfei/zeus/issues/new 提出来，我们会优先将反馈的问题写入文档
 
 也欢迎加入QQ群：336733312 进行讨论
